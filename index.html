@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --text-color: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: var(--primary-gradient);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        h1 {
+            font-size: 5rem;
+            color: var(--text-color);
+            margin: 0;
+            letter-spacing: -2px;
+            text-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            font-weight: 300;
+        }
+
+        .circle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            z-index: -1;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            from { transform: rotate(0deg) translate(100px) rotate(0deg); }
+            to { transform: rotate(360deg) translate(100px) rotate(-360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="circle" style="width: 300px; height: 300px; top: -150px; left: -150px;"></div>
+    <div class="circle" style="width: 200px; height: 200px; bottom: -100px; right: -100px; animation-duration: 15s;"></div>
+
+    <div class="container">
+        <h1>Hello World</h1>
+        <p>A beautiful beginning starts here.</p>
+    </div>
+</body>
+</html>
